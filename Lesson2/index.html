@@ -1,0 +1,897 @@
+                    <!DOCTYPE html>
+            <html lang="bg">
+            <head>
+                <meta charset="UTF-8">
+                <meta name="viewport" contet="width=device-width, initial-scale=1.0">
+                <title>футбол</title>
+            </head>
+            <body>
+                <div class="box">
+                    <h1>Добре дошли в моя футболен уебсайт</h1>
+                    <P>This is a simple webpage ceated with HTML and CSS
+                    </div>
+                <div class="flex-container">
+                    <div class="футболен отбор1">футболен отбор 1 Любимият ми отбор е Челси</div>
+                    <div class="футболна топка2">футболна топка 2 Любимата ми футболна топка е на шампионска лига</div>
+                    <div class="футболист3">футболист 3 Меси си отдължи договора с интер маями</div>
+                <div>
+                        <div class="container">
+                    <div class="column"> Column 1 conted</div>
+                    <div class="column"> Column 2 conted</div>
+                </div>
+                <h1>Добре дошли в моя футболен уебсайт</h1>
+                <p>през юни започва световното парвенство по футбол.</p>  </p>
+                <h2>Вече тук ще говорим за мачове между клубни отбори</h2>
+                <P> ще бъдат много интересни двата полъфинала на Шампионската лига. Единият по не интересният е Atletico De Madrid срещу Arsenal изненадващо беше че Atletico de Madrid отстраниха Barcelona любимият ми отбор. а Вторият по интересният е Bayern  Munich срещу носителят на шампионската лига миналата година- а имено Paris Saint German.</P>
+                <form action="/submit" method="POST">
+                    <label for="name">име:</label>
+                    <input type="text" id="name" name="name">
+
+                    <p>Gender:</p>
+                    <input type="radio" id="male" name="genger" vaule="male">
+                    <label for="male">мъж</label>
+                    <input type="radio" id="female" name="genger" vaule="female">
+                    <label for="female">жена</label>
+
+                    <p>interests:</p>
+                    <input type="chckbox" id="coding" name="interest" value="coding">
+                    <label for="coding">Coding</label>
+                    <input type="chckdox" id="music" name="interest" vaule="music">
+                    <label for="music">музика</label>
+
+                    <label for="country">Държава:</label>
+                    <select id="country" name="country">
+                        <option vaule="usa">Сащ</option>
+                        <option vaule="canada">Канада</option>
+                    </select>
+
+                    <input type="submit" vaule="Submit">
+
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name">
+                    </div>
+        
+                </form>
+
+
+            </script>
+                const form = document.getElementById("my form");
+                const nameInput = document.getElementById("name");
+                const emailInput = document.getElementById(email);
+                const passwordInput = document.getElementById(password);
+                const errorMessage = document.getElementById("error Message");
+
+            <script>
+
+            </script>
+                form.addEventListener("submit", function (event) {
+
+                })
+                <form id="dinamicForm">
+                    <label for="hobby">Do you have any hobbies?</label>
+                    <select id="hobby" name="hobby">
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                    <div id="additionalFields"></div>
+                    <button type="submit">Submit</button>
+                </form>
+
+            <script>
+
+            </script>
+                const hobbySelect = document.ElementById("hobby");
+                const additionalFields = document.getElementById("additionalFields");
+
+                hobbySelect.addEventListenerr("change", function () {
+                    if (hobbySelect.value === "yes") {
+                        additionalFields,innerHTML =
+                            <label for="hobbyDetails">Please describe your hobbies:</label>
+                            <textaera id="HobyDetails" name="hobbyDetails" rows="4"></textaera>
+                        ;
+                    } else {
+                        additionalFields.innerHTML = "";
+                    }
+                });
+
+            <script>
+            
+            </script>
+
+                <form id="removeForm">
+                    <label for="email">Email:</label>
+                    <iunput type="email" id="email" name="email">
+                    <button type="button" id=""removeEmail">Remove Email Fiel Field</button>
+                </form>
+
+            <script>
+
+            </script>
+                const emailField = document.detElementById("email");
+                const removeButton = document.getElementById("removeEmail"):emailField
+
+                removeButton.addEventListener("click", function () {
+                    emailField.remove();
+                    removeButton.remove();
+                });
+
+            <script>
+
+            </script>
+
+                <form id="dataForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age">
+                    <button type="submit">Submit</button>
+                </form>
+                <div id="fromData"></div>
+
+            <script>
+
+            </script>
+                const dataForm = document.getElementById("dataForm");
+                const fromDataDisplay = document.getElementById("fromData");
+                data.Form.addEventListener("submit", function (event) {
+                    event.preventDefault();
+                    const name = document.getElementById("name").value;
+                    const age = document.getElementById("age").value;
+
+                    formDataDisplay.innerHTML = '<p>Thank you, ${name}! Your age is ${age}.</p>'
+                });
+
+            <script>
+
+            </script>
+
+                <form id="apiForm">
+                    <label for="username" name="username"required></label>
+                    <input type="text" id="username" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" <required>
+                    <button type="submit">Submit</button>
+                </form>
+                <p id="responseMessage"></p>
+
+            <script>
+
+            </script>
+                const apiForm = document.getElementById("apiForm");
+                const responseMessage = document.getElementById("responseMessage")
+
+                apiForm.addEventListener("submit", async function (event) {
+                    event.preventDefault();
+
+                    const username = document.getElementById("username").value;
+                    const email = document.getElementById("email").value;
+
+                    const response = await fetch("hyttps://jsnoplaceholder.typicode.com/posts", {
+                        method: "POST",
+                        headers: {
+                            "Content Type": "application/json"
+                        },
+
+                        const data = await response.json();
+                        responseMessage.textMessage.textContent = 'Succes! Your data was submitted with ID: ${data.id}';
+                    });
+            <script>
+
+                <button id="fetchData">Fetch Users</button>
+                <ul id="userlist"></ul>
+
+            </script>
+                const fetchDataButton = document.getElementById("fetchData");
+                const userList = document.getElementById("userList");
+
+                fetchDataButton.addEventListener("click", async function () {
+                    const response = await fetch("https://jsponlaceholder.typicode.com/users");
+                    const users  = await response.json();
+
+                    userList.innerHTML = "";
+                    user.forEach(user => {
+                        const listItem = document.createElement("li");
+                        listItem.textContent = '${user.name} (${user.email})';
+                        userList.appendChild(listItem);
+                    });
+                });
+
+            <script>
+
+            </script>
+
+                try {
+                    const response = await fetch("https://jsonplaceholder.typicode.com/invalid-endpoint");
+                    if (!response.ok) {
+                        throw new Error("Failled to fetch data");
+                    }
+                    const data = await response.jso ();
+                    console.log(data);
+                } catch (erron) {
+                    console.error("Error:", error.message);
+                }
+    
+                <table id="dataTable" border="1">
+                        <thead>
+                        <tr>
+                            <th>Name</th>>
+                            <th>Email<th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+
+            <script>
+
+            </script>
+                const tableBody = document.querySelector("#dataTable tbody");
+
+                fetch("https://jsonplaceholder.typicode.com/users")
+                    .then(response => response.json())
+                    .then(data => {
+                        data.forEach(user => {
+                            const row = document.createElement("tr");
+                            row.innerHTML = '
+                                <td>${user.name}</tb>
+                                <tb>${user.email}</tb>
+                                <tb>${user.age || "N/A"}</tb>
+
+                            tableBody.appendChild(row);
+                        });
+                    })
+                    .catch(error => console.error("Error:", error));
+
+            <script>
+
+            </script>
+
+                <select id="foleFilter">
+                    <option value="all">All</option>
+                    <option value="Developer">Developer</option>
+                    <option value="Designer">Designer</option>
+                    <option value="Manager">Manager</option>
+                </select>
+                <ul id="filteredList"></ul>
+
+            <script>
+
+            </script>
+                const data = [
+                    { name: "John Doe", role: "Developer", age: 25}
+                    { name: "Jane Smith", role: "Desinger", age: 30}
+                    { name: "Alice Johnson", role: "Developer", age: 28}
+                    { name: "Bob Brown", role: "Manager", age: 35}
+                ];
+
+                const roleFilter = document.getElementById("roleFilter");
+                const filterredList = document.getElementById("filterredList");
+
+                function  renderList(filterredData) {
+                    filteredList.innerHTML = "";
+                    filteredData.forEach(person => {
+                        const listItem = document.createElement("li");
+                        listItem.textContent = '${person.name} - ${person.role}';
+                        filteredList.appendChild(ListItem);
+                    });
+                }
+
+                roleFilter.addEventListener("change", funsion () {
+                    const selectRole = roleFilter.value;
+                    const filteredData =
+                        selectedRole === "all" ? data : data : data.filter(person => person.role===selectedRole);
+                    renderList(filteredData);
+                });
+
+                renderList(data);
+
+            <script>
+
+            </srcipt>
+
+                <input type="text" id="searchBar" placeholder="Search by name">
+                <ul id="searchResults"></ul>
+
+            </script>
+
+            <script>
+                    const searchBar = document.getElementById("searchBar");
+                    const searchResults = document.getElementById("searchResults");
+        
+                <button id="sortByName">Sort by Name</button>
+                <ul id="sortedList"></ul>
+
+            </script>
+
+            </script>
+                const data = [
+                    { name: "John Doe", age: 25, date: "2023-01-10" },
+                    { name: "Jane Smith", age: 30, date: "2023-02-15" },
+                    { name: "Alice Johnson", age: 28, date: "2023-01-25" },
+                    { name: "Bob Brown", age: 35, date: "2023-03-05" }
+                ]
+
+                const sortByNameButton = document.getElementById("sortByName");
+                const sortedList = document.getElementById("sortedList");
+
+                function renderList(data) {
+                    sortedList.innerHTML = "";
+                    data.forEach(item => {
+                        const listItem = document.creatwElement("li");
+                        listItem.textContent = '${item.name} - Age: ${item.age}';
+                        sortedList.appendChild(listItem);
+                    });
+                }
+
+                sortByNameButton.addEventListener("click", () => {
+                    data.sort((a, b) => a.name.localeCompare(b.name));
+                    renderList(data);
+                });
+
+                renderList(data);
+
+            <script>
+
+                </script>
+            
+                    <button id="sortByAge">Sort by Age</button>
+                    <script>
+                    sortByAgeButton.addEventListener("click", () => {
+                        data.sort((a, b) => a.age - b.age);
+                        renderList(data);
+                    });
+                </script>
+
+                <button id="sortByDate">Sort by Date</button>
+
+                </script>
+                    const soryByDateButton = document.getElementById("sortByDate");
+                    
+                    sortByDateButton.addEventListener("click", () => {
+                        data.sort((a, b) => new Date(a.date) - new Date(b.date));
+                        renderList(data);
+                    });
+                <script>
+
+                <select id="sortOptions">
+                    <option value="name">Name</option>
+                    <option value="age">Age</option>
+                    <option value="date">Date</option>
+                </select>
+
+                <script>
+                    const sortOptions = document.getElementById("sortOptions");
+                        
+                    sortOptions.addEventListener("change", () => {
+                        const selectedOption = sortOptions.value;
+                            
+                        if (selectedOption === "name") {
+                            data.sort((a, b) => a.name.localeCompare(b.name));
+                        } else if (selectedOption === "age") {
+                            data.sort((a, b) => a.age - b.age);
+                        } else if (selectedOption === "date") {
+                            data.sort((a, b) => new Date(a.date) - new Date(b.date));
+                        }
+                            
+                            
+                        renderList(data);
+                    });
+                </script>
+
+                    <ul id="userList"><ul>
+                    <button id="prevPage" disabled>Previous</button>
+                    <button id="nextPage">Next</button>
+
+                </script>
+                    const data = {
+                        { id: 1, name: "Alice Johnson", role: "Developer" },
+                        { id: 2, name: "Bob Brown", role: "Designer" },
+                        { id: 3, name: "Charlie Adams", role: "Manager" },
+                        { id: 4, name: "Davit White", role: "Analyst" },
+                        { id: 5, name: "Eve Black", role: "Developer" },
+                        { id: 6, name: "Frank Green", role: "Desinger" },
+                        { id: 7, name: "Grace Lee", role: "Manager" },
+                        { id: 8, name: "Hank Miller", role: "Analyst" },
+                        { id: 9, name: "Ivy Wilson", role: "Developer"},
+                        { id: 10, name: "Jack Davis", role "Desinger" },
+                    ];
+
+                    const userList = document.getElementById("userList");
+                    const prevPage = document.getElementBiId("prevPage");
+                    const nextPage = document.getElementById("nextPage");
+
+                    let currentPage = 1;
+                    const itemsPerPage = 3;
+
+                    function renderList() {
+                        userList.innerHTML = "";
+                        const startIndex = (currentPage - 1) * itemsPerPage;
+                        const endIndex = startIndex + itemsPerPage;
+                        const paginatedItems = data.slice(startIndex, endIndex);
+
+                        paginatedItems.forEach(item => {
+                            const listItem = document.creatwElement("li")
+                            listItem.textContent = '${item.name} - ${item.role}';
+                            userList.appendChild(listItem);
+                        });
+
+                        prevPage.disabled = currentPage === 1;
+                        nextPage.disabled = endIndex >= data.length;
+                    }
+
+                    prevPage.addEventListener("click", () => {
+                        if (currentPage > 1) {
+                            currentPage--;
+                            renderList();
+                        }
+                    });
+                    nextPage.addEventListener("click", () => {
+                        if (currentPage * itemsPerPage < data.length) {
+                            currentPage++;
+                            renderList();
+                        }
+                    });
+
+                    renderList();
+                <script>
+
+                <p id="pageNumber">Page 1</p>
+
+                <script>
+                    const pageNumber = document.getElementBiId("pageNumber");
+
+                    function updatePageNumber() {
+                        pageNumber.textContent = 'Page ${currentPage}';
+                    }
+
+                    prevPage.addEventListener("click", () => {
+                        if (currentPage > 1) {
+                            currentPage--;
+                            renderList();
+                            updatePageNumber();
+                        }
+                    });
+
+                    nextPage.addEventListener("click", () => {
+                        if (currentPage * itemsPerPage < data.legnt) {
+                            currentPage++;
+                            renderList();
+                            updatePageNumber();
+                        }
+                    });
+
+                    updatePageNumber();
+                </script>
+
+                <div id="PaginationButtons"></div>
+
+                <script>
+                        const paginationButtons = document.getElementById("paginationButtons");
+                    function updatePaginationButtons() {
+                        paginationButtons.innerHTML = "";
+                        const totalPages = Math.ceil(data.leght / itemsPerPage);
+
+                        for (let i = 1; i <= totalPages; i++) {
+                            const pageButton = document.createElement("button");
+                            pageButton.textContent = i;
+                            pageButton.addEventListener("click", () => {
+                                currentPage = i;
+                                renderList();
+                                updatePageNumber();
+                            });
+
+                            paginationButtos.appendChild(pageButton);
+                        }
+                    }
+
+                    updatePaginationButtons();
+                </script>
+
+                <script>
+                    async function fetcnData() {
+                        const cachedData = localStorage.getItem("apiData")
+
+                        if (cachedData) {
+                            console.log("Using cached data");
+                            return JSON.parse(cachedData);
+                        } else {
+                            console.log("Fetching from API...");
+                            const response = await fetch("https://jsonplaceholder.typicode.com/users");
+                            const.data = await respopnse.json();
+
+                            localStorage.setItem("apiData", JSONstringify(data));
+                            return data;
+                        }
+                    }
+
+                    fetchData().then(data => console.log(data));
+                </script>
+
+                <script>
+                    const cacheExpiration = 60000;
+
+                    async function fetchWithExpiration() {
+                        const cachedData = JSON.parse(localStorage.getItem("cachedApiData"));
+                        const timestamp = localStorage.getItem("timestamp");
+
+                        if (cachedData && timestamp && (Date.now() - timestamp < cacheExpiration)) {
+                            console.log("Using  cached data");
+                            return cachedData;
+                        } else {
+                            console.log("Fetching new data...");
+                            const response = await fetch("https://jsonplaceholder.typicode.com/users");
+                            const data = await response.json();
+
+                            localStorage.setItem("cachedApidata", JSON.stringify(data));
+                            LocalStorage.setItem("timestamp", Date.now());
+
+                            return data;
+                        }
+                    }
+        
+                    fetchWithExpiration(.then(data +> console.log(data));
+
+                </script>
+
+                <script>
+                    function fetchData() {
+                        fetsch("https://jsonplaceholder.typicode.com/posts/1")
+                            .then(response => response.json())
+                            .then(data => {
+                                document.getElementById("postTitle").textContent = data.title;
+                            });
+                        }
+
+                    setInterval(fetchData, 5000);
+
+                <script>
+
+                <script>
+
+                    const socket = new WebSocket("wss://echo.websocket server");
+
+                    socket.onopen = function () {
+                        console.log("Connected to WebSocket server");
+                        socket.send("Hello, WebSocket!");
+                    };
+
+                    socket.onmessage = funcion (event) {
+                    console.log("Received:", event.data);
+                    };
+
+                    socket.onsole = fuction () {
+                    console.log("WebSocket connection clossed");
+                    };
+
+                    <input type="text" id="messageInput" placeholder="Type a message">
+                    <button id="sendButton">Send</button>
+                    <ul id="chatMessages"></ul>
+
+                </script>
+                    const socket = new WebSocket("wss://echo.websocket.org");
+                    const mesageInput = document.getElementById("messageInput");
+                    const sendButton = document.getElementById("sendButton");
+                    const chatmessages = document.getElementById("chatMessages");
+
+                    socket.onmessage = function (event) {
+                        const messageItem = document.createElement("li")
+                        messageItem.textContent = "Server: " + event.data;
+                        chatMessages.appendChild(messageItem);
+                    };
+
+                    sendButton.add.addEventListener("click", function () {
+                        const message = messageInput.value;
+                        socket.send(message);
+
+                        const messageItem = document.createElement("li")
+                        messageItem.textContent = "You: " + message;
+                        chatMessages.appendChild(messageItem);
+
+                        messageInput.value = "";
+                    });
+                </script>
+
+                <script>
+                    const stockSocket = new WebSocket("wss://ws.finnhub.io?token=YOUR_API_KEY");
+
+                    stockSocket.onopen = function (event) {
+                        stockSocket.send(JSON.stringify({ type; "subscribe", symbol: "AAPL" }));
+                    };
+
+                    stockSocket.onmessage = function (event) {
+                        const stockData = JSON.parse(event.data);
+                        document.getElementById("stockPrice").textContent =
+                        "Apple Stock Price: $" + stockData.p;
+                    };
+
+                </script>
+
+                <canvas id="myChart" width="400" height="200"></canvas>
+
+                <script>
+                    const ctx = document.getElementBiId("myChart").getContext("2d");
+
+                    new Chart(ctx, {
+                        type: "bar",
+                        data: {
+                            labels: ["Apple", "Banana, "Cerry", "Date", "Elderberry"],
+                            datasets: [{
+                                label: "Fruit Sales",
+                                data: [12, 19, 3, 5, 2],
+                                backgroundcolor: ["red", "yellow", "pink" "brown", "purple"]
+                            }]
+                        }
+                    });
+                </script>
+
+                <canvas id="salesChart" width="400" height="200"></canvas>
+                
+                <script>
+                    const ctx = document.getElementById("salesChart").getContext(2d);
+
+                    const salesChart = new Chart(ctx, {
+                        type: "line",
+                        data: {
+                            labels: ["Week 1", "Week 2", "Week 3", "Week 4"],
+                            datasets: [{
+                                label: "Weekly Sales",
+                                data: [10, 15, 8, 20],
+                                bordercolor: "blue",
+                                fill: false
+                            }]
+                        }
+                    });
+
+                    async function updateChart() {
+                        const response = await fetct("https://jsonplaceholder.typicode.com/posts/1");
+                        const data = await response.json();
+                        const newSalesValue = Math.floor(Math.random() * 50);
+
+                        salesChart.data.datasets[0].data.push(newSalesValue);
+                        salesChart.data.labels.push('Week ${salesChart.data.labels.lenght + 1}');
+                        salesChart.update();
+                    }
+
+                    setInterval(updateChart, 5000);
+
+                </script>
+
+                <canvas id=""pieChart"></canvas>
+
+                <script>
+                    const pieCtx = document.getElementBiId("pieChart").getContext("2d");
+
+                    const pieChart = new Chart(pieCtx, {
+                        type: "pie",
+                        data: {
+                            labels: ["USA", "Europe", "Asia", "Other"],
+                            datasets: [[
+                                data: [40, 30, 20, 10],
+                                backgroundColor: ["blue", "green", "red", "yellow"]
+                        }]
+                    
+                    }0;
+                </script>
+
+                <button id="logoutButton">Logout</button>
+
+                <script>
+                    const logoutButton = document.getElementBiId("logoutButton");
+
+                    logoutButton.addEventListener("click", () => {
+                        localstorage.removeItem("token");
+                        window.location.reolad();
+                    });
+                </script>
+
+                
+                    async function fetchUserData() {
+                        const token = localStorage.getItem("token");
+
+                        if (!token) {
+                            console.log("User is not authenticated");
+                        }
+
+                        const response = await fetch("https://reqres.in/api/users/2", {
+                            headers: { "authorization": 'Bearer ${token}' {
+                        });
+
+                        const data = await response.json();
+                        console.log("User Data:", data);
+                    }
+
+                    fetchUserData();
+                
+
+                <script>
+                async function fetchUserProfile() {
+                    const token = localStorage.getItem("token");
+
+                    if (!token) {
+                        console.log("User not authenticated");
+                        return;
+                    }
+
+                    const response = await fetch("https://reqres.in/api/user/2", {
+                        method: "GET",
+                        headers:  "authorization": 'Bearer token' }
+                });
+
+                const data = await response.json();
+                console.log("User Profile:",) data);
+            }
+            
+            fetchUserProfile();
+
+            </script>
+
+            <form id="secureform">
+                <input type="hidden" id="csrToken" value="random_token_123">
+                <input type="text" id="comment" placeholder="Enter a comment">
+                <button type="submit">Submit</button>
+                </form>
+
+                <script>
+                    document.getElementById("secureForm").addEventListener("submit", function (event) {
+                        const token = document.getElementBiId("csrToken").value;
+
+                        fetch("https://example.com/api/comment", {
+                            method: "POST",
+                            headers: { "X-CSRF-Token": token },
+                            body: JSON.stringify({ comment: document.getElementBiId("comment").value })
+                        });
+
+                        event.prevenDefaut();
+                    });
+                </script>
+
+                if (window.location.protocol !== "https") {
+                    alert("Warning: You're not using a secure conection.");
+                }
+
+                <h2>Login</h2>
+                <input type="email" id="email" place holder="email"
+                <input type="password" id="password" place holder="password"
+                <input id="LoginButton">Login</button>
+
+                </script>
+                    const loginButton = document.getElementBiId("loginButton");
+                    const message = document.getElementBiId("message");
+
+                    loginButton.addEventListener("cick", async () => {
+                        const email = document.getElementBiId("email").value;
+                        const password = document.getElementBiId("password").value;
+
+                        const.response = await fetch("https://reqrest.in/api/login/", {
+                            method: "POST"
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({email, password })
+                        });
+
+                        const data = await response.json();
+
+                        if (response.ok) {
+                            LocalStorage.setItem("token", data.token);
+                            localStorage.setItem("Role", "Admin");
+                            window.location.hrev = "dashboard.html";
+                        } else {
+                            message.textContent = "Invalid login credentials";
+                        }
+                    });
+                <script>
+
+                </script>
+
+                    function logAction(action) {
+                        let logs = JSON.parse(localStorage.getItem("logs")) || [];
+                        logs.push({ action, timestamp: new Date().toISOString() });
+                        localStorage.setItem("logs", JSON.strigify(logs));
+                    }
+
+                    document.getElementById("LOginButton").addEventListener("click", () => {
+                        logAction("User logged in");
+                    });
+                <script>
+
+                <script src="https://accounts.google.com/gsi/client" async defer></script>
+                <div id="g_id_singin" data-type="standart"></div>
+                    data-client_id="YOUR_GOOGLE_CLIENT_ID"
+                    data-callback="handleCredentialResponse">
+                </div>
+                <div class="g_id_singin" data-type="standard'></div>
+
+                <script>
+                    function handleCredentialResponse(response) {
+                        console.log("ID Token:", response.credential);
+                        localStorage.setItem("token", response.credential);
+                        wiindow location.hrev = "dashboard.html";
+                    }
+                </script>
+
+                <a hrev="https://github.com/login/oauth/authorize?client_id=YOUR_GITHUB_CLIENT_ID">
+                    <button>Sing in with GitHub</button>
+                </a>
+
+                <script>
+                    async function getGitHubUser(token) {
+                        const response = await fetch("https://api.github.com/user", {
+                            headers: { Autohorization: 'Bearer ${token}'}
+                        });
+                        const data = await response.json();
+                        console.log("GitHub User:", data);
+                        localStorage.setItem("user", JSON.stringify(data));
+                        window.location.hrev = "dashboard.html";
+                    }
+
+
+                    const urlParamas = new URLSearchParamsa(window.location.search);
+                    const code = ulParamas.get("code");
+
+                    if (code) {
+                        fetch("htpps://github.com/login/oauth/access_token", {
+                            method: "POST",
+                            headers: {
+                                "Content-Type": "application/json", {
+                                Accept: "application/json"
+                            },
+                            body: JSON.stingify({
+                                client_id: "YOUR_GITHUB_CLIENT_ID",
+                                client_secret: "YOUR_GITHUB_CLIENT_SESRET",
+                                code
+                            })
+                            })
+                            .then(response => response.json())
+                            .then(data => getGitHubUser(data.access_token));
+                    }
+                </script>
+
+                <picture>
+                    <source srcset="image.webp" type="image/webp"
+                    <img scr="image.jpg" alt="Optimized Image">
+                </picture>
+
+                <html lahg="en">
+                <head>
+                    <title>Learn Web Design - Free Course</title>
+                    <meta name="description" content="A complete web design course for beginners."
+                    <meta name="keywords" content="web design, HTML, CSS, JavaScript.">
+                </head>
+                <body>
+                    <h1>Welcome to Web Design 101</h1>
+                    <p>Learn how to build websites with HTML, CSS, and JavaScript.</p>
+                </body>
+                </html>
+
+                <meta description="продаване на футболни тениски">
+                <img alt="размер на тениската"
+
+                <link rel="manifest" hrev="manifest.json">
+
+                if ("serviceWorker" in navigator) {
+                    navigator.serviceWorker.register("serviceWorker .js")
+                        .then(() => console.log("Service Worker Registreted"))
+                        .catch(error => console.log("Service Worker Registration Failed:", error));
+                }
+
+                let deferredPrompt;
+
+                window.addEventListener("beforeinstallprompt", event => {
+                    event.preventDefaut();
+                    deferredPromt = event;
+                    document.getElementById("installButton").style/display = "block";
+                });
+
+                document.getElementById("installButton").addEventListener("click", () => {
+                    deferredPrompt.prompt();
+                });
+                
+
+    <a href="https://www.youtube.com/watch?v=WAmWeAV_Qpg">Ето го и първият мач: България срещу Турция!Просто цъкнете този мач който искате и ведна ще се премести в youtube и ще можете да го изгледате</a>
+    <a hfer="https://www.youtube.com/watch?v=VE_gL95y0sQ">Ето го и вторият мач: Челси срещу Аякс!Просто цъкнете този мач който искате и веднага ще се премести в youtube и ще можете да го изгледате
+    <a href="https://www.youtube.com/watch?v=02WRh_EEN9g">Ето го и третият мач: Ливърпул срещу Еинтракт.Просто цъкнете този мач който искате и ведна ще се премести в youtube и ще можете да го изгледате
+    <a href="https://www.youtube.com/watch?v=YP6eAOJdjaY">Ето го и четвъртият мач: Байерн Мюхен срещу Клуб Брюж.Просто цъкнете този мач който искате и ведна ще се премести в youtube и ще можете да го изгледате
+    <a href="https://www.youtube.com/watch?v=J6Nls0T_spE">Ето го и петият мач: Барса срещу Олимпиакос.Просто цъкнете този мач който искате и ведна ще се премести в youtube и ще можете да го изгледате
+    <img src="https://www.example.;com/myimage.jpg" alt="An example image">
+</body>
+</html>
